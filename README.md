@@ -1,40 +1,28 @@
-## 🌐 Socials:
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://linkedin.com/in/gaurav-kumar-5bb707256)
+# Hi, I'm Gaurav Kumar
 
-# 💻 Tech Stack:
-![Python](https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54) 
-![Django](https://img.shields.io/badge/django-%23092E20.svg?style=for-the-badge&logo=django&logoColor=white) 
-![C++](https://img.shields.io/badge/c++-%2300599C.svg?style=for-the-badge&logo=c%2B%2B&logoColor=white) 
-![C](https://img.shields.io/badge/c-%2300599C.svg?style=for-the-badge&logo=c&logoColor=white) 
+I use AI and satellite data to study floods and air quality. I'm an M.Tech student in Computer Science (AI & ML) at Manav Rachna, India, and I'm looking for fully funded PhD positions.
 
+[Website](https://gkumar-research.vercel.app) · [Google Scholar](https://scholar.google.com/citations?user=YEjNYdMAAAAJ&hl=en) · [LinkedIn](https://www.linkedin.com/in/gaurav-kumar-5bb707256/) · [X](https://x.com/MyGauravk) · [Email](mailto:gauravjangra1110@gmail.com)
 
-![NumPy](https://img.shields.io/badge/numpy-%23013243.svg?style=for-the-badge&logo=numpy&logoColor=white) 
-![Matplotlib](https://img.shields.io/badge/Matplotlib-%23ffffff.svg?style=for-the-badge&logo=Matplotlib&logoColor=black) 
+## Selected projects
 
-![Open Source](https://img.shields.io/badge/Open_Source-3A8EBA?style=for-the-badge&logo=opensource&logoColor=white)
-![AI](https://img.shields.io/badge/Artificial_Intelligence-FF9C00?style=for-the-badge&logo=ai&logoColor=white)
+| Project | What it does |
+|---|---|
+| **[Dhemaji Flood Observatory](https://github.com/happy2234/dhemaji-flood-nisar)** ([live map](https://floodrecovery.earth)) | Maps the 2026 floods in Dhemaji, Assam from NASA–ISRO NISAR radar and ranks what to repair first. Built with Team AsaneCrown for NASA Space Apps 2026. |
+| **[Prostate MRI benchmark](https://github.com/happy2234/picai-cnn-vit-hybrid-benchmark)** | Compares CNN, Vision Transformer and hybrid models on the PI-CAI dataset under the same conditions. In progress. |
+| **[Inventory demand forecasting](https://github.com/happy2234/inventory-demand-forecasting)** | Forecasts demand on the M5 dataset with conformal prediction intervals. |
+| **[GPU Atlas](https://gpuatlas.in)** | A free site for comparing GPU specs and tracking prices in India. |
 
-# 📊 GitHub Stats:
-![](https://github-readme-stats.vercel.app/api?username=happy2234&theme=radical&hide_border=false&include_all_commits=true&count_private=true)<br/>
-![](https://github-readme-streak-stats.herokuapp.com/?user=happy2234&theme=radical&hide_border=false)<br/>
-![](https://github-readme-stats.vercel.app/api/top-langs/?username=happy2234&theme=radical&hide_border=false&include_all_commits=true&count_private=true&layout=compact)
+## Tools
 
-## 🏆 GitHub Trophies
-![](https://github-profile-trophy.vercel.app/?username=happy2234&theme=radical&no-frame=false&no-bg=false&margin-w=4)
+**Languages:** Python, C++, SQL  
+**Machine learning:** PyTorch, scikit-learn, LightGBM, XGBoost, SHAP  
+**Environmental data:** ERA5, GFS, NASA FIRMS, TROPOMI  
+**Engineering:** Git, Docker, Linux, FastAPI
 
-### ✍️ Random Dev Quote
-![](https://quotes-github-readme.vercel.app/api?type=horizontal&theme=radical)
+## Certifications
 
-### Credly Badge
 [![Credly Badge](https://images.credly.com/size/110x110/images/054913b2-e271-49a2-a1a4-9bf1c1f9a404/CyberEssentials.png)](https://www.credly.com/badges/32181074-9872-4944-8eea-0dedf297b905/public_url)
 [![Credly Badge](https://images.credly.com/size/110x110/images/33ed2910-9750-4613-aa2a-590e845c6edb/image.png)](https://www.credly.com/badges/e029b6fc-732d-42b7-8776-ea4fb2a2b975/public_url)
 [![Credly Badge](https://images.credly.com/size/110x110/images/030dff43-c0f1-4328-83d3-31e3124ca068/image.png)](https://www.credly.com/badges/1b1759cd-e838-474f-90e8-8252d3e17620/public_url)
 [![Credly Badge](https://images.credly.com/size/110x110/images/2d1797d5-1de7-4778-8975-9e5c6ec73a1a/image.png)](https://www.credly.com/badges/338267ac-36db-4781-9c15-41e6e283bbc0/public_url)
-
-### ![Alan Turing](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQLhHyv_TPF2YIgpUqXia8HBzonwCxX91M5OoU25yhZbxgMYTVfbc2hzkcKPi_1NKW_ZnI&usqp=CAU) 
-
-[![](https://visitcount.itsvg.in/api?id=happy2234&icon=0&color=0)](https://visitcount.itsvg.in)
-
-</div>
-
-<!-- Proudly created with GPRM ( https://gprm.itsvg.in ) -->
