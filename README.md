@@ -2,7 +2,7 @@
 
 I use AI and satellite data to study floods and air quality. I'm an M.Tech student in Computer Science (AI & ML) at Manav Rachna, India, and I'm looking for fully funded PhD positions.
 
-[Website](https://gkumar-research.vercel.app) · [Google Scholar](https://scholar.google.com/citations?user=YEjNYdMAAAAJ&hl=en) · [LinkedIn](https://www.linkedin.com/in/gaurav-kumar-5bb707256/) · [X](https://x.com/MyGauravk) · [Email](mailto:gauravjangra1110@gmail.com)
+[Website](https://gkumar-research.vercel.app) · [Google Scholar](https://scholar.google.com/citations?user=YEjNYdMAAAAJ&hl=en) · [LinkedIn](https://www.linkedin.com/in/gaurav-kumar-5bb707256/) · [X](https://x.com/MyGauravk)
 
 ## Selected projects
 
